@@ -19,3 +19,11 @@
 
 ใช้ FBX ใน `v2-Rig` และ `v3-Animations` สำหรับ Roblox Studio (Texture ฝังอยู่ในไฟล์แล้ว)
 GLB ใน `v1-Original` บีบอัดแบบ `EXT_meshopt_compression` บางโปรแกรมอาจเปิดไม่ได้
+
+## ภาพตัวอย่าง
+
+ภาพแยกทีละส่วนอยู่ในโฟลเดอร์ `Previews`
+
+![ผีโพง](Previews/PhiPong.png)
+![หมา](Previews/Dog.png)
+![หน้ากาก](Previews/Mask.png)
